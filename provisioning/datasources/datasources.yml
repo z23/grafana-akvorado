@@ -2,7 +2,7 @@ apiVersion: 1
 
 datasources:
   - name: 'akvorado'
-    type: 'ovhcloud-akvorado-datasource'
+    type: 'z23-akvorado-datasource'
     access: proxy
     isDefault: false
     orgId: 1
