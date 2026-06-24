@@ -79,5 +79,8 @@
     "react-dom": "^19.0.0",
     "tslib": "2.5.3"
   },
-  "packageManager": "npm@10.2.4"
+  "packageManager": "npm@10.2.4",
+  "overrides": {
+    "ajv": "^8.17.1"
+  }
 }
