@@ -44,6 +44,14 @@ const config = async (env): Promise<Configuration> => {
       'slate-plain-serializer',
       '@grafana/slate-react',
       'react',
+      // Externalize the automatic JSX runtime so bundled deps that compile with it
+      // (e.g. @uiw/react-codemirror) use the HOST React's jsx-runtime instead of a
+      // bundled copy. Required under React 19: a bundled react@19 jsx-runtime stamps
+      // elements with Symbol.for('react.transitional.element'), which the Grafana host's
+      // React 18 reconciler rejects (it only accepts 'react.element'). Grafana exposes
+      // react/jsx-runtime + react/jsx-dev-runtime via its shared-dependencies map.
+      'react/jsx-runtime',
+      'react/jsx-dev-runtime',
       'react-dom',
       'react-redux',
       'redux',
