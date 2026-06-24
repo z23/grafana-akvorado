@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
   "type": "datasource",
-  "name": "Akvorado",
-  "id": "ovhcloud-akvorado-datasource",
+  "name": "Akvorado (z23 fork)",
+  "id": "z23-akvorado-datasource",
   "metrics": true,
   "info": {
     "description": "Akvorado netflow data source using akvorado api",
     "author": {
-      "name": "ovhcloud"
+      "name": "z23"
     },
     "keywords": [
       "datasource"
