@@ -1,6 +1,6 @@
 {
   "name": "akvorado",
-  "version": "1.0.37",
+  "version": "1.0.39",
   "description": "Akvorado netflow data source using akvorado api",
   "scripts": {
     "build": "webpack -c ./.config/webpack/webpack.config.ts --env production",
@@ -36,7 +36,7 @@
     "@types/react-dom": "^19.0.0",
     "@types/react-router-dom": "^5.2.0",
     "@types/testing-library__jest-dom": "5.14.8",
-    "axios": "^1.7.7",
+    "axios": "^1.18.1",
     "copy-webpack-plugin": "^11.0.0",
     "css-loader": "^6.7.3",
     "eslint-plugin-deprecation": "^2.0.0",
@@ -82,6 +82,9 @@
   "packageManager": "npm@10.2.4",
   "overrides": {
     "ajv": "^8.17.1",
+    "@eslint/eslintrc": {
+      "ajv": "^6.12.6"
+    },
     "eslint": {
       "ajv": "^6.12.6"
     }

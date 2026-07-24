@@ -4,6 +4,9 @@
   "name": "Akvorado (z23 fork)",
   "id": "z23-akvorado-datasource",
   "metrics": true,
+  "backend": true,
+  "alerting": true,
+  "executable": "gpx_akvorado",
   "info": {
     "description": "Akvorado netflow data source using akvorado api",
     "author": {
@@ -47,11 +50,5 @@
         "type": "panel"
       }
     ]
-  },
-  "routes": [
-    {
-      "path": "akvorado-root",
-      "url": "{{ .JsonData.url }}"
-    }
-  ]
+  }
 }
