@@ -47,13 +47,13 @@ jobs:
       - name: Test backend
         uses: magefile/mage-action@v3
         with:
-          version: '1.17.2'
+          version: 'v1.17.2'
           args: coverage
 
       - name: Build backend
         uses: magefile/mage-action@v3
         with:
-          version: '1.17.2'
+          version: 'v1.17.2'
           args: buildAll
 
       - name: Sign plugin

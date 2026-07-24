@@ -72,14 +72,14 @@ jobs:
         if: steps.check-for-backend.outputs.has-backend == 'true'
         uses: magefile/mage-action@v3
         with:
-          version: '1.17.2'
+          version: 'v1.17.2'
           args: coverage
 
       - name: Build backend
         if: steps.check-for-backend.outputs.has-backend == 'true'
         uses: magefile/mage-action@v3
         with:
-          version: '1.17.2'
+          version: 'v1.17.2'
           args: buildAll
 
       - name: Check for E2E
